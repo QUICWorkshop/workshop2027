@@ -1,0 +1,22 @@
+name: Rebuild site
+
+on:
+  push:
+    branches: ["main"]
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: ${{ github.workflow }}
+  cancel-in-progress: true
+
+jobs:
+  rebuild:
+    name: Rebuild site
+    runs-on: ubuntu-latest
+    steps:
+      - name: Trigger the quicworkshop.org Pages build
+        env:
+          GH_TOKEN: ${{ secrets.SITE_REBUILD_TOKEN }}
+        run: gh workflow run jekyll-gh-pages.yml -R QUICWorkshop/quicworkshop.org -r main
