@@ -1,0 +1,20 @@
+name: CI
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  lint:
+    name: lint
+    permissions:
+      contents: read  # to check out the repository
+    uses: QUICWorkshop/.github/.github/workflows/lint.yml@9c2f6f55e3187d445312a9a106f1a1da457e561e  # v1.0.0
