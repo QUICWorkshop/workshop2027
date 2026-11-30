@@ -1,5 +1,8 @@
 # **2027 QUIC Workshop**
 
+<img src="https://quicworkshop.org/images/final_hammer_quic.svg"
+  alt="QUIC Workshop logo" width="150" align="right">
+
 **The inaugural QUIC Workshop happens July 15-16, 2027 in Berlin, Germany.**
 
 This is a unique event; most of the time is unstructured, promoting unfiltered
