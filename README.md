@@ -81,8 +81,8 @@ All attendees will be expected to adhere to the [Code of Conduct][conduct] and
 the [Chatham House Rule][chatham]. We will publish a summary of what happens at
 the Workshop that includes a list of participants.
 
-Please make a statement of interest using this form as soon as possible and no
-later than **20 March 2027**.
+Please make a statement of interest by [emailing the Program Committee][pc] as
+soon as possible and no later than **20 March 2027**.
 
 ## **Important Dates**
 
@@ -95,8 +95,8 @@ later than **20 March 2027**.
 
 Thanks to Mozilla for sponsoring our venue.
 
-*If you would like to sponsor a dinner or social event, please contact Lars
-Eggert.*
+*If you would like to sponsor a dinner or social event, please contact us by
+[emailing the Program Committee][pc].*
 
 ## **Program Committee**
 
@@ -107,5 +107,6 @@ The PC for the Workshop is:
 * Kazuho Oku  
 * Lucas Pardue
 
+[pc]: mailto:pc@quicworkshop.org
 [conduct]: https://quicworkshop.org/conduct
 [chatham]: https://www.chathamhouse.org/about-us/chatham-house-rule
