@@ -17,4 +17,4 @@ jobs:
     name: lint
     permissions:
       contents: read  # to check out the repository
-    uses: QUICWorkshop/.github/.github/workflows/lint.yml@9c2f6f55e3187d445312a9a106f1a1da457e561e  # v1.0.0
+    uses: QUICWorkshop/.github/.github/workflows/lint.yml@aea177116507d207fe863b9ca8f90997f15b8c2d  # v1.1.0
